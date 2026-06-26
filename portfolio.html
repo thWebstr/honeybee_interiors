@@ -109,7 +109,7 @@
       function renderProjects(filter) {
         const filtered = filter === 'all' ? projects : projects.filter(p => p.category === filter);
         grid.innerHTML = filtered.map((p, i) => `
-          <a href="/project.html?id=${p.id}" class="project-card cinematic-reveal interactive" style="animation-delay: ${i * 0.05}s">
+          <a href="project.html?id=${p.id}" class="project-card cinematic-reveal interactive" style="animation-delay: ${i * 0.05}s">
             <div class="project-img-wrap">
               <img src="${p.image}" alt="${p.title}" class="project-img" loading="lazy">
               <div class="project-hover-overlay"><span>View Project <i class="fas fa-arrow-right"></i></span></div>

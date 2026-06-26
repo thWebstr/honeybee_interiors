@@ -9,7 +9,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Open-Plan', 'Bespoke Joinery', 'Contemporary'],
     description: 'A light-filled open-plan apartment inside the iconic Gasholders building at King\'s Cross. The brief called for a bold, colour-driven interior that celebrated the industrial heritage of the building while feeling unmistakably luxurious. Custom joinery, a statement kitchen island, and rich jewel-toned accents define every room.',
-    image: '/images/projects/gasholders_apartment.webp',
+    image: 'images/projects/gasholders_apartment.webp',
     featured: true,
   },
   {
@@ -19,7 +19,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Full Renovation', 'Victorian', 'Bold Colour'],
     description: 'A full-scale Victorian terrace renovation that fused the home\'s original architectural details with a daring, contemporary palette. Every room was reimagined — from the deep teal dining room to the botanical-inspired master bedroom — creating a cohesive, characterful home.',
-    image: '/images/projects/swiss_cottage.webp',
+    image: 'images/projects/swiss_cottage.webp',
     featured: true,
   },
   {
@@ -29,7 +29,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Family Home', 'Eclectic', 'Bold Colour'],
     description: 'A joyful, eclectic family home designed to work as hard as it looks. Bold wallpapers, playful patterns, and a carefully curated mix of vintage and contemporary furniture make every room a discovery. Functionality was paramount, with bespoke storage solutions throughout.',
-    image: '/images/projects/wanstead_home.webp',
+    image: 'images/projects/wanstead_home.webp',
     featured: true,
   },
   {
@@ -39,7 +39,7 @@ export const projects = [
     category: 'Kitchen Design',
     tags: ['Kitchen', 'Bespoke', 'Contemporary'],
     description: 'A total kitchen transformation in a suburban home. The design moved away from a cramped galley layout to a bold, open-plan kitchen-diner with shaker-style cabinetry in a deep forest green, a herringbone tiled splashback, and an oversized island that anchors the space.',
-    image: '/images/projects/kitchen_pinner.webp',
+    image: 'images/projects/kitchen_pinner.webp',
     featured: true,
   },
   {
@@ -49,7 +49,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Full Renovation', 'Georgian', 'Luxury'],
     description: 'A stunning Georgian house brought into the 21st century. Working with the proportions of a listed building, the design introduced a rich palette of terracotta, warm cream, and burnished brass. The result is a home that feels timeless, calm, and deeply considered.',
-    image: '/images/projects/canonbury_house.webp',
+    image: 'images/projects/canonbury_house.webp',
     featured: true,
   },
   {
@@ -59,7 +59,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Full Renovation', 'Riverside', 'Natural Materials'],
     description: 'A newly-built riverside home styled from scratch. The palette drew on the surrounding landscape — sage green, warm stone, and natural linen — to create an interior that feels connected to its riverside setting while remaining unmistakably elegant.',
-    image: '/images/projects/richmond_project.webp',
+    image: 'images/projects/richmond_project.webp',
     featured: true,
   },
   {
@@ -69,7 +69,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Open-Plan', 'Family', 'Contemporary'],
     description: 'The ground floor of a large family home was completely reconfigured to create a flowing open-plan living, dining, and kitchen space. New bifold doors, a bespoke kitchen, and a cohesive material palette of oak, white concrete, and dusty rose transformed the feel entirely.',
-    image: '/images/projects/acton_house_ground_floor.webp',
+    image: 'images/projects/acton_house_ground_floor.webp',
     featured: true,
   },
   {
@@ -79,7 +79,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Bedrooms', 'Bespoke Joinery', 'Contemporary'],
     description: 'The upper floors of the Acton House project, focusing on the master suite, guest rooms, and a bespoke home office. Custom wardrobes, an upholstered headboard wall, and bold graphic wallpapers give each room its own distinct personality.',
-    image: '/images/projects/acton_house_top_floor.webp',
+    image: 'images/projects/acton_house_top_floor.webp',
     featured: true,
   },
   {
@@ -89,7 +89,7 @@ export const projects = [
     category: 'Commercial',
     tags: ['Commercial', 'Clinic', 'Wellness'],
     description: 'An award-winning aesthetic clinic interior designed to feel premium, calming, and clinical all at once. The palette of blush, marble, and brushed gold elevates the experience from the moment a client walks through the door.',
-    image: '/images/projects/bare_brilliance_clinic.webp',
+    image: 'images/projects/bare_brilliance_clinic.webp',
     featured: false,
   },
   {
@@ -99,7 +99,7 @@ export const projects = [
     category: 'Commercial',
     tags: ['Office', 'Commercial', 'Fitzrovia'],
     description: 'A boutique commercial office space in the heart of Fitzrovia. The design balanced a creative, inspiring atmosphere with the practical demands of a professional workspace — using biophilic elements, acoustic panels, and bespoke breakout furniture.',
-    image: '/images/projects/bolsover_st_w1.webp',
+    image: 'images/projects/bolsover_st_w1.webp',
     featured: false,
   },
   {
@@ -109,7 +109,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Victorian Terrace', 'Bold Colour', 'Family'],
     description: 'A Victorian terrace in Brondesbury given a bold, characterful makeover. Deep walls, patterned tiling in the kitchen, and a mix of antique and contemporary furniture creates a home full of personality and warmth.',
-    image: '/images/projects/brondesbury.webp',
+    image: 'images/projects/brondesbury.webp',
     featured: true,
   },
   {
@@ -119,7 +119,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Townhouse', 'Renovation', 'Classic'],
     description: 'A multi-storey Canonbury townhouse redesigned to reflect the family\'s refined, well-travelled aesthetic. Original features were preserved and enhanced while each floor received a distinct colour story, from a dramatic inky-blue hallway to a sunlit, linen-clad top-floor retreat.',
-    image: '/images/projects/canonbury_townhouse.webp',
+    image: 'images/projects/canonbury_townhouse.webp',
     featured: true,
   },
   {
@@ -129,7 +129,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Apartment', 'Luxury', 'Chelsea'],
     description: 'A compact Chelsea apartment redesigned to maximise space and light while maintaining a high-end finish. Mirrored joinery, a neutral-luxe palette, and cleverly integrated storage make the apartment feel far larger than its footprint.',
-    image: '/images/projects/chelsea_apartment.webp',
+    image: 'images/projects/chelsea_apartment.webp',
     featured: false,
   },
   {
@@ -139,7 +139,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Townhouse', 'Luxury', 'Full Renovation'],
     description: 'A prestigious Chelsea townhouse renovation carried out over six months. Bespoke cabinetry, hand-laid Moroccan zellige tiles, a custom staircase runner, and an art collection curated alongside the design make this one of the studio\'s standout projects.',
-    image: '/images/projects/chelsea_townhouse.webp',
+    image: 'images/projects/chelsea_townhouse.webp',
     featured: true,
   },
   {
@@ -149,7 +149,7 @@ export const projects = [
     category: 'E-Décor',
     tags: ['E-Décor', 'Remote', 'Cottage'],
     description: 'A remote design project for a holiday cottage in Germany, completed entirely through our E-Décor service. Mood boards, sourcing guides, and detailed layouts were delivered digitally, allowing the client to create a beautiful, cohesive home without a single site visit.',
-    image: '/images/projects/cottage_germany.webp',
+    image: 'images/projects/cottage_germany.webp',
     featured: false,
   },
   {
@@ -159,7 +159,7 @@ export const projects = [
     category: 'Award',
     tags: ['Houzz Award', '2018', 'Dream Home'],
     description: 'Recognised with the prestigious DreamHouzz award in 2018, this project was celebrated for its exceptional blend of bold colour, considered layout, and personalised styling — a true reflection of the Honeybee Interiors design philosophy.',
-    image: '/images/projects/dream_houzz_2018.webp',
+    image: 'images/projects/dream_houzz_2018.webp',
     featured: false,
   },
   {
@@ -169,7 +169,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Family Home', 'Renovation', 'Contemporary'],
     description: 'A complete interior redesign for a family home in Ealing. The client wanted a space that felt grown-up and stylish but could withstand the demands of a busy family life. Durable materials, concealed storage, and a calming, earthy palette delivered exactly that.',
-    image: '/images/projects/ealing_house.webp',
+    image: 'images/projects/ealing_house.webp',
     featured: false,
   },
   {
@@ -179,7 +179,7 @@ export const projects = [
     category: 'Commercial',
     tags: ['Commercial', 'Post-Production', 'Creative'],
     description: 'A creative post-production studio interior designed to inspire collaboration and creativity. Acoustic solutions, ergonomic workstations, and a bold brand-led colour palette make this a workspace that people genuinely want to be in.',
-    image: '/images/projects/farm_post_production.webp',
+    image: 'images/projects/farm_post_production.webp',
     featured: false,
   },
   {
@@ -189,7 +189,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Detached House', 'Countryside', 'Natural Materials'],
     description: 'A beautiful detached house on the edge of Hadley Wood, styled to embrace its semi-rural setting. Organic textures, warm woods, and a sophisticated neutral palette create a home that feels both elegant and effortlessly relaxed.',
-    image: '/images/projects/hadley_wood.webp',
+    image: 'images/projects/hadley_wood.webp',
     featured: false,
   },
   {
@@ -199,7 +199,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Victorian', 'Ground Floor', 'Open-Plan'],
     description: 'The ground floor of a large Highgate Victorian was opened up to create a sociable flow between the kitchen, dining room, and reception. A confident use of colour — including a dramatic teal Aga and midnight blue cabinetry — gives the space real personality.',
-    image: '/images/projects/high_gate_house_ground_floor.webp',
+    image: 'images/projects/high_gate_house_ground_floor.webp',
     featured: false,
   },
   {
@@ -209,7 +209,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Victorian', 'Bedrooms', 'Bespoke'],
     description: 'The upper floors of the Highgate House project. A master bedroom with a bespoke walk-in wardrobe, a playfully decorated children\'s room, and a serene home office demonstrate the versatility of design across a single home.',
-    image: '/images/projects/high_gate_house_top_floors.webp',
+    image: 'images/projects/high_gate_house_top_floors.webp',
     featured: false,
   },
   {
@@ -219,7 +219,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Flat', 'Contemporary', 'Highgate'],
     description: 'A compact Highgate flat refurbished to maximise its potential. Smart zoning divided the open-plan living area into distinct spaces for relaxing and working, while a refined palette of charcoal, blush, and antique brass keeps the scheme cohesive and sophisticated.',
-    image: '/images/projects/highgate_flat.webp',
+    image: 'images/projects/highgate_flat.webp',
     featured: false,
   },
   {
@@ -229,7 +229,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Townhouse', 'Luxury', 'Holland Park'],
     description: 'One of West London\'s most desirable addresses. This Holland Park townhouse was redesigned around a warm, maximalist sensibility — gallery walls, velvet upholstery, antique rugs, and bespoke lighting create a space that is deeply personal and utterly liveable.',
-    image: '/images/projects/holland_park_townhouse.webp',
+    image: 'images/projects/holland_park_townhouse.webp',
     featured: true,
   },
   {
@@ -239,7 +239,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Basement', 'Flat', 'Clever Lighting'],
     description: 'A notoriously tricky typology — the London basement flat — transformed through clever use of lighting, mirrors, and a bright, considered palette. What was once a dark and underused space is now a desirable, light-filled home.',
-    image: '/images/projects/islington_basement_flat.webp',
+    image: 'images/projects/islington_basement_flat.webp',
     featured: false,
   },
   {
@@ -249,7 +249,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Townhouse', 'Georgian', 'Full Renovation'],
     description: 'A Georgian townhouse in the heart of Islington, renovated to celebrate its original period features while introducing a fresh, contemporary layer. Original cornicing and fireplaces are set against new textures and a warm, layered colour palette.',
-    image: '/images/projects/islington_townhouse.webp',
+    image: 'images/projects/islington_townhouse.webp',
     featured: false,
   },
   {
@@ -259,7 +259,7 @@ export const projects = [
     category: 'Commercial',
     tags: ['Commercial', 'Hospitality', 'Racecourse'],
     description: 'A prestigious hospitality commission at Kempton Park Racecourse. The Royal Box interior was redesigned to reflect the glamour of the races — rich greens, gold accents, and luxurious seating that make this the most coveted vantage point on raceday.',
-    image: '/images/projects/kempton_royal_box.webp',
+    image: 'images/projects/kempton_royal_box.webp',
     featured: false,
   },
   {
@@ -269,7 +269,7 @@ export const projects = [
     category: 'Commercial',
     tags: ['Office', 'Commercial', 'Contemporary'],
     description: 'A corporate office interior redesigned to support modern, agile working. Breakout spaces, collaborative zones, and a design-forward aesthetic make this a workplace that attracts and retains talent while still meeting the practical demands of a busy business.',
-    image: '/images/projects/kennet_office.webp',
+    image: 'images/projects/kennet_office.webp',
     featured: false,
   },
   {
@@ -279,7 +279,7 @@ export const projects = [
     category: 'Commercial',
     tags: ['Hotel', 'Hospitality', 'Commercial'],
     description: "A boutique hotel room concept for a property near King's Cross station. The design balances the demands of a hotel product — durability, functionality, and brand consistency — with the warmth and personality that make a stay truly memorable.",
-    image: '/images/projects/kings_cross_hotel.webp',
+    image: 'images/projects/kings_cross_hotel.webp',
     featured: false,
   },
   {
@@ -289,7 +289,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Flat', 'Period Property', 'Maida Vale'],
     description: 'A characterful Maida Vale flat with original Art Deco detailing, sympathetically updated for contemporary living. Curved furniture, a warm terracotta palette, and eclectic art pieces honour the building\'s history while making the space entirely current.',
-    image: '/images/projects/maida_vale_flat.webp',
+    image: 'images/projects/maida_vale_flat.webp',
     featured: false,
   },
   {
@@ -299,7 +299,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Apartment', 'Renovation', 'Muswell Hill'],
     description: 'A top-floor apartment in Muswell Hill redesigned to feel light, airy, and sociable. The open-plan living area was reconfigured around a statement sofa and art collection, with bifold doors opening onto a newly landscaped terrace.',
-    image: '/images/projects/muswell_hill_apartment.webp',
+    image: 'images/projects/muswell_hill_apartment.webp',
     featured: false,
   },
   {
@@ -309,7 +309,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Townhouse', 'Luxury', 'Notting Hill'],
     description: 'A beautiful stucco-fronted Notting Hill townhouse redesigned in a palette of dusky pink, deep forest green, and aged brass. Every detail — from the bespoke kitchen to the hand-painted mural in the hallway — was meticulously considered.',
-    image: '/images/projects/nottinghill_house.webp',
+    image: 'images/projects/nottinghill_house.webp',
     featured: false,
   },
   {
@@ -319,7 +319,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Full Renovation', 'Victorian', "Queen's Park"],
     description: "A classic Queen's Park Victorian renovation completed over four months. The brief was for a family home that felt relaxed and unpretentious but was still beautifully finished. The result — a warm, layered interior with bold accents and thoughtful bespoke storage — ticked every box.",
-    image: '/images/projects/queens_park_house.webp',
+    image: 'images/projects/queens_park_house.webp',
     featured: false,
   },
   {
@@ -329,7 +329,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Flat', 'First-Time Buyer', 'Renovation'],
     description: "A first-time buyer's flat in Shepherd's Bush, redesigned on a considered budget without compromising on style. Smart sourcing, a bold paint palette, and a few investment pieces — a sofa, a light fitting, a rug — did the heavy lifting.",
-    image: '/images/projects/shepherds_bush_flat.webp',
+    image: 'images/projects/shepherds_bush_flat.webp',
     featured: false,
   },
   {
@@ -339,7 +339,7 @@ export const projects = [
     category: 'Residential',
     tags: ['Penthouse', 'Luxury', 'Soho'],
     description: 'A Soho penthouse designed for an art-collector client who wanted their home to feel like a private gallery. The pale, textural palette lets the art breathe while carefully considered lighting transforms the space from day to night.',
-    image: '/images/projects/soho_penthouse.webp',
+    image: 'images/projects/soho_penthouse.webp',
     featured: false,
   },
 ];

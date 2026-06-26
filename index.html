@@ -174,7 +174,7 @@
       featuredProjects.forEach((p, i) => {
         const cls = i === 0 ? 'project-card wide' : 'project-card';
         grid.innerHTML += `
-          <a href="/project.html?id=${p.id}" class="${cls} cinematic-reveal interactive">
+          <a href="project.html?id=${p.id}" class="${cls} cinematic-reveal interactive">
             <div class="project-img-wrap">
               <img src="${p.image}" alt="${p.title}" class="project-img" loading="lazy">
               <div class="project-hover-overlay">
