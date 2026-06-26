@@ -36,11 +36,19 @@ class CinematicApp {
     const cursor = document.getElementById('custom-cursor');
     if (!cursor) return;
 
-    // Disable custom cursor on touch devices
-    if (window.matchMedia('(pointer: coarse)').matches) {
+    // Disable custom cursor on touch devices or small screens
+    const isTouch = window.matchMedia('(pointer: coarse)').matches;
+    const isMobile = window.innerWidth <= 1024;
+
+    if (isTouch || isMobile) {
       cursor.style.display = 'none';
       return;
     }
+
+    // Double check on touch start to be safe
+    window.addEventListener('touchstart', () => {
+      cursor.style.display = 'none';
+    }, { once: true });
 
     let mouseX = window.innerWidth / 2, mouseY = window.innerHeight / 2;
 
@@ -107,7 +115,8 @@ class CinematicApp {
         y: 40,
         opacity: 0,
         stagger: 0.1,
-        ease: 'power3.out'
+        ease: 'power3.out',
+        immediateRender: false
       }, '-=0.3');
 
     let isOpen = false;
