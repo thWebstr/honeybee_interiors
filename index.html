@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Honeybee Interiors | Luxury Interior Design London</title>
+    <meta name="description" content="Honeybee Interiors – London's award-winning interior design studio. Bold, colourful, and deeply personal interiors by Sacha Berger." />
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  </head>
+  <body>
+    <div id="custom-cursor"></div>
+
+
+    <!-- Navigation -->
+    <nav class="cinematic-nav" id="main-nav">
+      <div class="container nav-content">
+        <a href="/" class="logo interactive">
+          <img src="/images/HONEYBEE+LOGO+.webp" alt="Honeybee Interiors Logo" class="logo-img">
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="interactive nav-active">Home</a></li>
+          <li><a href="/portfolio.html" class="interactive">Projects</a></li>
+          <li><a href="/services.html" class="interactive">Services</a></li>
+          <li><a href="/press.html" class="interactive">Press</a></li>
+          <li><a href="/testimonials.html" class="interactive">Testimonials</a></li>
+          <li><a href="/about.html" class="interactive">About</a></li>
+          <li><a href="/about.html#contact" class="magnetic-btn interactive">Get In Touch</a></li>
+        </ul>
+        <button class="mobile-nav-toggle interactive" id="menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero-section">
+        <!-- Hero Slideshow -->
+        <div id="hero-slideshow">
+          <div class="hero-slide" style="background-image: url('/images/projects/gasholders_apartment.webp'); background-position: center 20%;"></div>
+          <div class="hero-slide" style="background-image: url('/images/projects/canonbury_house.webp'); background-position: center 30%;"></div>
+          <div class="hero-slide" style="background-image: url('/images/projects/cottage_germany.webp'); background-position: center 25%;"></div>
+          <div class="hero-slide" style="background-image: url('/images/projects/dream_houzz_2018.webp'); background-position: center 30%;"></div>
+          <div class="hero-slide" style="background-image: url('/images/projects/swiss_cottage.webp'); background-position: center 40%;"></div>
+        </div>
+
+      </section>
+
+      <!-- Statement Section -->
+      <section class="statement-section">
+        <div class="container statement-content">
+          <p class="statement-text cinematic-reveal">
+            "Transforming spaces is my love. It's not just about design, it's about creating environments that reflect your <em>lifestyle</em> and bring <em>joy</em>."
+          </p>
+          <span class="statement-author cinematic-reveal">Sacha Berger, Founder</span>
+        </div>
+      </section>
+
+      <!-- Featured Projects -->
+      <section class="featured-section">
+        <div class="container">
+          <div class="section-header cinematic-reveal">
+            <span class="section-label">Selected Works</span>
+            <h2 class="serif">Curated Portfolio</h2>
+          </div>
+          <div class="project-grid featured-grid" id="featured-grid">
+            <!-- Populated by JS -->
+          </div>
+          <div class="section-footer cinematic-reveal">
+            <a href="/portfolio.html" class="magnetic-btn interactive">View All Projects</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Overview -->
+      <section class="services-overview-section">
+        <div class="container">
+          <div class="services-overview-grid">
+            <div class="services-overview-left cinematic-reveal">
+              <span class="section-label">Our Philosophy</span>
+              <h2 class="serif">Bespoke Design, Personally Delivered</h2>
+              <p>At Honeybee Interiors, we believe your home should be a direct reflection of your personality and a sanctuary for your lifestyle. Founded by Sacha Berger, our studio takes a deeply personal approach to every project, whether it's a full-scale Victorian renovation in North London or a remote E-Décor transformation in Germany.</p>
+              <p>We pride ourselves on being approachable, professional, and endlessly creative, ensuring that high-end interior design is accessible through our flexible two-tiered service model.</p>
+              <a href="/services.html" class="magnetic-btn interactive" style="margin-top: 2rem;">Explore Our Services</a>
+            </div>
+            <div class="services-overview-right">
+              <div class="service-card cinematic-reveal">
+                <div class="service-number">01</div>
+                <h3>Interior Design</h3>
+                <p>Full-scale renovation or room-by-room restyling. We handle everything from concept to completion.</p>
+              </div>
+              <div class="service-card cinematic-reveal">
+                <div class="service-number">02</div>
+                <h3>E-Décor</h3>
+                <p>Remote professional design for those who want expert guidance without site visits.</p>
+              </div>
+              <div class="service-card cinematic-reveal">
+                <div class="service-number">03</div>
+                <h3>Home Staging</h3>
+                <p>Stage your home for sale to increase its appeal and achieve the best possible price.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Press -->
+      <section class="press-section">
+        <div class="container">
+          <span class="section-label cinematic-reveal">As Featured In</span>
+          <div class="press-strip cinematic-reveal">
+            <span>Elle Decor</span>
+            <span class="sep">·</span>
+            <span>Living Etc</span>
+            <span class="sep">·</span>
+            <span>25 Beautiful Homes</span>
+            <span class="sep">·</span>
+            <span>Ideal Homes</span>
+            <span class="sep">·</span>
+            <span>Sunday Times Magazine</span>
+            <span class="sep">·</span>
+            <span>Homes &amp; Gardens</span>
+            <span class="sep">·</span>
+            <span>Grazia</span>
+          </div>
+          <p class="houzz-award cinematic-reveal">Winner of Houzz Best of Design &amp; Service, 14 consecutive years, including 2024</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <img src="/images/HONEYBEE+LOGO+.webp" alt="Honeybee Interiors" class="footer-logo">
+          <p>London-based interior design<br>studio founded by Sacha Berger.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/portfolio.html">Projects</a></li>
+            <li><a href="/services.html">Services</a></li>
+            <li><a href="/press.html">Press</a></li>
+            <li><a href="/testimonials.html">Testimonials</a></li>
+            <li><a href="/about.html">About Sacha</a></li>
+            <li><a href="/about.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <a href="mailto:hello@honeybeeinteriors.co.uk">hello@honeybeeinteriors.co.uk</a>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/honeybeeinteriors" target="_blank" rel="noopener" class="interactive" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.pinterest.co.uk/honeybeeinteriors" target="_blank" rel="noopener" class="interactive" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+            <a href="https://www.houzz.co.uk/pro/honeybeeinteriors" target="_blank" rel="noopener" class="interactive" aria-label="Houzz"><i class="fab fa-houzz"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© 2025 Honeybee Interiors Ltd. All rights reserved.</p>
+          <p>Areas served: Queen's Park, Notting Hill, Chelsea, Kensington, Islington, Richmond and across London</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+    <script type="module">
+      import { featuredProjects } from './src/projects.js';
+      const grid = document.getElementById('featured-grid');
+      featuredProjects.forEach((p, i) => {
+        const cls = i === 0 ? 'project-card wide' : 'project-card';
+        grid.innerHTML += `
+          <a href="/project.html?id=${p.id}" class="${cls} cinematic-reveal interactive">
+            <div class="project-img-wrap">
+              <img src="${p.image}" alt="${p.title}" class="project-img" loading="lazy">
+              <div class="project-hover-overlay">
+                <span>View Project <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+            <div class="project-meta">
+              <h3>${p.title}</h3>
+              <p>${p.location} · ${p.category}</p>
+            </div>
+          </a>`;
+      });
+    </script>
+  </body>
+</html>

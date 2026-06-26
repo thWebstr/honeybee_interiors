@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project | Honeybee Interiors</title>
+    <meta name="description" content="Project detail — Honeybee Interiors, London's award-winning interior design studio." />
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  </head>
+  <body>
+    <div id="custom-cursor"></div>
+
+    <nav class="cinematic-nav" id="main-nav">
+      <div class="container nav-content">
+        <a href="/" class="logo interactive">
+          <img src="/images/HONEYBEE+LOGO+.webp" alt="Honeybee Interiors Logo" class="logo-img">
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="interactive">Home</a></li>
+          <li><a href="/portfolio.html" class="interactive nav-active">Projects</a></li>
+          <li><a href="/services.html" class="interactive">Services</a></li>
+          <li><a href="/press.html" class="interactive">Press</a></li>
+          <li><a href="/testimonials.html" class="interactive">Testimonials</a></li>
+          <li><a href="/about.html" class="interactive">About</a></li>
+          <li><a href="/about.html#contact" class="magnetic-btn interactive">Get In Touch</a></li>
+        </ul>
+        <button class="mobile-nav-toggle interactive" id="menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <main id="project-main">
+      <!-- Project Hero -->
+      <section class="project-hero" id="project-hero">
+        <div class="project-hero-bg" id="project-hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container project-hero-content">
+          <a href="/portfolio.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+          <div id="project-header"></div>
+        </div>
+      </section>
+
+      <!-- Project Body -->
+      <section class="project-body">
+        <div class="container project-body-inner">
+          <div class="project-description" id="project-description">
+            <!-- Populated by JS -->
+          </div>
+          <aside class="project-sidebar" id="project-sidebar">
+            <!-- Populated by JS -->
+          </aside>
+        </div>
+      </section>
+
+      <!-- Next Project -->
+      <section class="next-project-section">
+        <div class="container">
+          <a href="#" id="next-project-link" class="next-project-card interactive cinematic-reveal">
+            <span class="section-label">Next Project</span>
+            <h2 class="serif" id="next-project-title"></h2>
+            <div class="next-project-img-wrap">
+              <img src="" alt="" id="next-project-img" class="next-project-img">
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <img src="/images/HONEYBEE+LOGO+.webp" alt="Honeybee Interiors" class="footer-logo">
+          <p>London-based interior design<br>studio founded by Sacha Berger.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/portfolio.html">Projects</a></li>
+            <li><a href="/services.html">Services</a></li>
+            <li><a href="/press.html">Press</a></li>
+            <li><a href="/testimonials.html">Testimonials</a></li>
+            <li><a href="/about.html">About Sacha</a></li>
+            <li><a href="/about.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <a href="mailto:hello@honeybeeinteriors.co.uk">hello@honeybeeinteriors.co.uk</a>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/honeybeeinteriors" target="_blank" rel="noopener" class="interactive" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.pinterest.co.uk/honeybeeinteriors" target="_blank" rel="noopener" class="interactive" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+            <a href="https://www.houzz.co.uk/pro/honeybeeinteriors" target="_blank" rel="noopener" class="interactive" aria-label="Houzz"><i class="fab fa-houzz"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© 2025 Honeybee Interiors Ltd. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+    <script type="module">
+      import { projects, getProjectById } from './src/projects.js';
+
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id');
+      const project = getProjectById(id);
+
+      if (!project) {
+        window.location.href = '/portfolio.html';
+      } else {
+        document.title = `${project.title} | Honeybee Interiors`;
+
+        // Hero
+        document.getElementById('project-hero-bg').style.backgroundImage = `url('${project.image}')`;
+        document.getElementById('project-header').innerHTML = `
+          <span class="section-label">${project.category}</span>
+          <h1 class="serif">${project.title}</h1>
+          <p class="project-location">${project.location}</p>
+        `;
+
+        // Body
+        document.getElementById('project-description').innerHTML = `
+          <h2 class="serif">About the Project</h2>
+          <p>${project.description}</p>
+          <a href="/about.html#contact" class="magnetic-btn interactive" style="margin-top: 2rem;">Start Your Project</a>
+        `;
+
+        document.getElementById('project-sidebar').innerHTML = `
+          <dl class="project-specs">
+            <dt>Location</dt><dd>${project.location}</dd>
+            <dt>Category</dt><dd>${project.category}</dd>
+            <dt>Services</dt><dd>${project.tags.join(', ')}</dd>
+          </dl>
+        `;
+
+        // Next project
+        const currentIndex = projects.findIndex(p => p.id === id);
+        const next = projects[(currentIndex + 1) % projects.length];
+        const nextLink = document.getElementById('next-project-link');
+        nextLink.href = `/project.html?id=${next.id}`;
+        document.getElementById('next-project-title').textContent = next.title;
+        const nextImg = document.getElementById('next-project-img');
+        nextImg.src = next.image;
+        nextImg.alt = next.title;
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Honeybee Interiors</title>
+    <meta name="description" content="Browse the full portfolio of Honeybee Interiors — luxury residential and commercial interior design projects across London." />
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  </head>
+  <body>
+    <div id="custom-cursor"></div>
+
+    <nav class="cinematic-nav" id="main-nav">
+      <div class="container nav-content">
+        <a href="/" class="logo interactive">
+          <img src="/images/HONEYBEE+LOGO+.webp" alt="Honeybee Interiors Logo" class="logo-img">
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="interactive">Home</a></li>
+          <li><a href="/portfolio.html" class="interactive nav-active">Projects</a></li>
+          <li><a href="/services.html" class="interactive">Services</a></li>
+          <li><a href="/press.html" class="interactive">Press</a></li>
+          <li><a href="/testimonials.html" class="interactive">Testimonials</a></li>
+          <li><a href="/about.html" class="interactive">About</a></li>
+          <li><a href="/about.html#contact" class="magnetic-btn interactive">Get In Touch</a></li>
+        </ul>
+        <button class="mobile-nav-toggle interactive" id="menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="section-label cinematic-reveal">Our Work</span>
+          <h1 class="serif cinematic-reveal">Curated Projects</h1>
+          <p class="page-hero-sub cinematic-reveal">A gallery of award-winning residential and commercial transformations, from bespoke joinery in King's Cross to heritage renovations in Chelsea.</p>
+        </div>
+      </section>
+
+      <!-- Filter Bar -->
+      <section class="filter-section">
+        <div class="container">
+          <div class="filter-bar cinematic-reveal" id="filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="Residential">Residential</button>
+            <button class="filter-btn" data-filter="Commercial">Commercial</button>
+            <button class="filter-btn" data-filter="Kitchen Design">Kitchen</button>
+            <button class="filter-btn" data-filter="E-Décor">E-Décor</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Grid -->
+      <section class="portfolio-grid-section">
+        <div class="container">
+          <div class="project-grid masonry-grid" id="portfolio-grid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <img src="/images/HONEYBEE+LOGO+.webp" alt="Honeybee Interiors" class="footer-logo">
+          <p>London-based interior design<br>studio founded by Sacha Berger.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/portfolio.html">Projects</a></li>
+            <li><a href="/services.html">Services</a></li>
+            <li><a href="/press.html">Press</a></li>
+            <li><a href="/testimonials.html">Testimonials</a></li>
+            <li><a href="/about.html">About Sacha</a></li>
+            <li><a href="/about.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <a href="mailto:hello@honeybeeinteriors.co.uk">hello@honeybeeinteriors.co.uk</a>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/honeybeeinteriors" target="_blank" rel="noopener" class="interactive" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.pinterest.co.uk/honeybeeinteriors" target="_blank" rel="noopener" class="interactive" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+            <a href="https://www.houzz.co.uk/pro/honeybeeinteriors" target="_blank" rel="noopener" class="interactive" aria-label="Houzz"><i class="fab fa-houzz"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p>© 2025 Honeybee Interiors Ltd. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+    <script type="module">
+      import { projects } from './src/projects.js';
+      const grid = document.getElementById('portfolio-grid');
+      const filterBar = document.getElementById('filter-bar');
+
+      function renderProjects(filter) {
+        const filtered = filter === 'all' ? projects : projects.filter(p => p.category === filter);
+        grid.innerHTML = filtered.map((p, i) => `
+          <a href="/project.html?id=${p.id}" class="project-card cinematic-reveal interactive" style="animation-delay: ${i * 0.05}s">
+            <div class="project-img-wrap">
+              <img src="${p.image}" alt="${p.title}" class="project-img" loading="lazy">
+              <div class="project-hover-overlay"><span>View Project <i class="fas fa-arrow-right"></i></span></div>
+            </div>
+            <div class="project-meta">
+              <h3>${p.title}</h3>
+              <p>${p.location} · ${p.category}</p>
+            </div>
+          </a>`).join('');
+        // trigger scroll animations
+        document.querySelectorAll('.cinematic-reveal').forEach(el => {
+          const obs = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('active'); obs.unobserve(e.target); } });
+          }, { threshold: 0.1 });
+          obs.observe(el);
+        });
+      }
+
+      renderProjects('all');
+
+      filterBar.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderProjects(btn.dataset.filter);
+        });
+      });
+    </script>
+  </body>
+</html>
