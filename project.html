@@ -18,13 +18,13 @@
           <img src="/images/HONEYBEE+LOGO+.webp" alt="Honeybee Interiors Logo" class="logo-img">
         </a>
         <ul class="nav-links" id="nav-links">
-          <li><a href="index.html" class="interactive">Home</a></li>
-          <li><a href="portfolio.html" class="interactive nav-active">Projects</a></li>
-          <li><a href="services.html" class="interactive">Services</a></li>
-          <li><a href="press.html" class="interactive">Press</a></li>
-          <li><a href="testimonials.html" class="interactive">Testimonials</a></li>
-          <li><a href="about.html" class="interactive">About</a></li>
-          <li><a href="about.html#contact" class="magnetic-btn interactive">Get In Touch</a></li>
+          <li><a href="/" class="interactive">Home</a></li>
+          <li><a href="/portfolio/" class="interactive nav-active">Projects</a></li>
+          <li><a href="/services/" class="interactive">Services</a></li>
+          <li><a href="/press/" class="interactive">Press</a></li>
+          <li><a href="/testimonials/" class="interactive">Testimonials</a></li>
+          <li><a href="/about/" class="interactive">About</a></li>
+          <li><a href="/about/#contact" class="magnetic-btn interactive">Get In Touch</a></li>
         </ul>
         <button class="mobile-nav-toggle interactive" id="menu-toggle" aria-label="Toggle Menu">
           <span></span>
@@ -40,7 +40,7 @@
         <div class="project-hero-bg" id="project-hero-bg"></div>
         <div class="hero-overlay"></div>
         <div class="container project-hero-content">
-          <a href="portfolio.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+          <a href="/portfolio/" class="back-link"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
           <div id="project-header"></div>
         </div>
       </section>
@@ -80,12 +80,12 @@
         <div class="footer-links">
           <h4>Explore</h4>
           <ul>
-            <li><a href="portfolio.html">Projects</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="press.html">Press</a></li>
-            <li><a href="testimonials.html">Testimonials</a></li>
-            <li><a href="about.html">About Sacha</a></li>
-            <li><a href="about.html#contact">Contact</a></li>
+            <li><a href="/portfolio/">Projects</a></li>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/press/">Press</a></li>
+            <li><a href="/testimonials/">Testimonials</a></li>
+            <li><a href="/about/">About Sacha</a></li>
+            <li><a href="/about/#contact">Contact</a></li>
           </ul>
         </div>
         <div class="footer-contact">
@@ -114,7 +114,7 @@
       const project = getProjectById(id);
 
       if (!project) {
-        window.location.href = 'portfolio.html';
+        window.location.href = '/portfolio/';
       } else {
         document.title = `${project.title} | Honeybee Interiors`;
 
@@ -130,7 +130,7 @@
         document.getElementById('project-description').innerHTML = `
           <h2 class="serif">About the Project</h2>
           <p>${project.description}</p>
-          <a href="about.html#contact" class="magnetic-btn interactive" style="margin-top: 2rem;">Start Your Project</a>
+          <a href="/about/#contact" class="magnetic-btn interactive" style="margin-top: 2rem;">Start Your Project</a>
         `;
 
         document.getElementById('project-sidebar').innerHTML = `
@@ -145,7 +145,7 @@
         const currentIndex = projects.findIndex(p => p.id === id);
         const next = projects[(currentIndex + 1) % projects.length];
         const nextLink = document.getElementById('next-project-link');
-        nextLink.href = `project.html?id=${next.id}`;
+        nextLink.href = `/project/?id=${next.id}`;
         document.getElementById('next-project-title').textContent = next.title;
         const nextImg = document.getElementById('next-project-img');
         nextImg.src = next.image;
